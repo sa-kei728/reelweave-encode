@@ -4,7 +4,7 @@
 
 Encoding. It chooses settings that suit the destination and the video, and converts it into the video to publish.
 
-> This is a rough draft of the requirements. There is no code yet. The overall structure is in [reelweave](https://github.com/sa-kei728/reelweave).
+> This is a rough draft of the requirements, which the owner agreed to on 2026-12-30 ([D-2](docs/decisions/D-2.md), in Japanese). There is no code yet. The overall structure is in [reelweave](https://github.com/sa-kei728/reelweave).
 
 - **How it is built:** a wrapper of FFmpeg
 - **Use on its own:** to convert a video that you have for the place where it is published.
@@ -29,12 +29,13 @@ Encoding. It chooses settings that suit the destination and the video, and conve
 
 | To decide | How to decide it |
 |---|---|
+| YouTube or YouTube Shorts | Look at the sample made by hand |
 | The measure of quality, and the value to pass | The research "Criteria for layout and encoding" |
 | Whether a difference is left after the site converts it again | Measure it ourselves and decide |
 
 ## Official settings of the places to publish
 
-The place is not decided. These are the candidates, with what their official pages recommend for a normal video (not HDR), checked on 2026-12-30.
+For now, we assume YouTube or YouTube Shorts. The other places are listed for comparison. The table shows what the official pages recommend for a normal video (not HDR), checked on 2026-12-30.
 
 | Place | Video | Bitrate for 1080p | Sound | Source |
 |---|---|---|---|---|
